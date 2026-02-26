@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke: #2096ed;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-width: 6px;
+      }
+
+      .cls-6 {
+        fill: #2096ed;
+        fill-rule: evenodd;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-5 {
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" y="0" width="180" height="180"/>
+  <ellipse class="cls-3" cx="86.29" cy="153.36" rx="52" ry="2.5"/>
+  <rect class="cls-2" x="47.14" y="87.55" width="65.45" height="63.59" rx="20.57" ry="20.57"/>
+  <path class="cls-2" d="M80.29,41.14h0c9.86,0,17.85,7.99,17.85,17.85v2.11c0,9.86-7.99,17.85-17.85,17.85h0c-9.86,0-17.85-7.99-17.85-17.85v-2.11c0-9.86,7.99-17.85,17.85-17.85Z"/>
+  <rect class="cls-2" x="89.64" y="108.17" width="42.5" height="42.97" rx="20.57" ry="20.57"/>
+  <path class="cls-4" d="M110.47,132.24v-12.89"/>
+  <path class="cls-4" d="M110.47,140.11v-1"/>
+  <path class="cls-6" d="M33.53,46.1c0,.47,.38,.86,.86,.86s.86-.38,.86-.86v-5.39h5.39c.47,0,.86-.38,.86-.86s-.38-.86-.86-.86h-5.39v-5.39c0-.47-.38-.86-.86-.86s-.86,.38-.86,.86v5.39h-5.39c-.47,0-.86,.38-.86,.86s.38,.86,.86,.86h5.39v5.39Z"/>
+  <path class="cls-6" d="M147.09,62.17c0,.47,.38,.86,.86,.86s.86-.38,.86-.86v-3.23h3.23c.47,0,.86-.38,.86-.86s-.38-.86-.86-.86h-3.23v-3.23c0-.47-.38-.86-.86-.86s-.86,.38-.86,.86v3.23h-3.23c-.47,0-.86,.38-.86,.86s.38,.86,.86,.86h3.23v3.23Z"/>
+  <circle class="cls-5" cx="26" cy="81" r="3"/>
+  <circle class="cls-5" cx="132.71" cy="85.71" r="1.71"/>
+  <circle class="cls-5" cx="24.71" cy="130.29" r="1.71"/>
+  <circle class="cls-5" cx="153.71" cy="128.14" r="3"/>
+  <circle class="cls-5" cx="107.43" cy="27.86" r="3"/>
+</svg>

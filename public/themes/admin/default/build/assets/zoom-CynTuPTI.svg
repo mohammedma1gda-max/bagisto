@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 5px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3 {
+        stroke: #2096ed;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        stroke-width: 3.22px;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke-linecap: round;
+      }
+
+      .cls-2, .cls-4 {
+        stroke: #fff;
+      }
+
+      .cls-6 {
+        fill: #2096ed;
+      }
+    </style>
+  </defs>
+  <rect class="cls-5" y="0" width="120" height="120"/>
+  <path class="cls-3" d="M59,44.5l14.35-5.25,13.35,24.25c.19,.65,.29,1.32,.29,2,0,7.46-12.09,13.5-27,13.5s-27-6.04-27-13.5c0-.68,.1-1.35,.29-2l13.35-24.25,12.35,5.25Z"/>
+  <path class="cls-3" d="M38,63.5c2.17,3.67,10,10.5,24,8.5"/>
+  <path class="cls-4" d="M66,34l15.4,28m1.1,2l-.3-.55"/>
+  <path class="cls-6" d="M76,51.5l2.37-5.96c-3.56-5.02-18.87-23.54-18.87-23.54,0,0-14.48,17.28-17.89,22.08l2.39,7.42,6.5,3,12.24,3,7.26-2,6-4Z"/>
+  <path class="cls-2" d="M62.25,35.46l11.98,17.54"/>
+  <circle class="cls-1" cx="60.5" cy="35.5" r="22"/>
+  <path class="cls-1" d="M76,51l16,16"/>
+</svg>

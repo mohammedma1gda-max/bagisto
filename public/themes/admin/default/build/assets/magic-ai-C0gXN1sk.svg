@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e5e7eb;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #2096ed;
+        stroke-linecap: round;
+        stroke-width: 6px;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-4 {
+        stroke-linejoin: round;
+      }
+
+      .cls-6 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-5" y="0" width="180" height="180"/>
+    </clipPath>
+  </defs>
+  <g class="cls-6">
+    <g>
+      <path class="cls-1" d="M102.73,55.74l16.27,16.26-19.09,19.09-16.26-16.26,19.08-19.09Z"/>
+      <path class="cls-2" d="M37.68,152.32l62.06-62.06-16.26-16.26-62.06,62.06c-3.12,3.12-3.12,8.19,0,11.31l4.95,4.95c3.13,3.12,8.19,3.12,11.32,0Z"/>
+      <path class="cls-4" d="M83.47,74l16.26,16.26m-16.26-16.26l-62.06,62.06m62.06-62.06l13.6-13.6m2.66,29.86l13.61-13.61m-13.61,13.61l-62.06,62.06M108.39,60.4l4.95,4.95m-4.95-4.95c-3.13-3.12-8.19-3.12-11.32,0m11.32,0h0c-3.13-3.12-8.19-3.12-11.32,0h0m16.27,4.95c3.13,3.12,3.13,8.19,0,11.31m0-11.31h0c3.13,3.12,3.13,8.19,0,11.31h0M37.68,152.32c-3.12,3.12-8.19,3.12-11.32,0m11.32,0h0c-3.12,3.12-8.19,3.12-11.32,0h0m0,0l-4.95-4.95m0,0c-3.13-3.12-3.13-8.19,0-11.31m0,11.31h0c-3.13-3.12-3.13-8.19,0-11.31h0"/>
+      <path class="cls-3" d="M118,107l-.03-13"/>
+      <path class="cls-3" d="M142,94l-10.93-8.75"/>
+      <path class="cls-3" d="M152,66l-14-.03"/>
+      <path class="cls-3" d="M68,57l13,.03"/>
+      <path class="cls-3" d="M81,33l8.75,10.93"/>
+      <path class="cls-3" d="M109,22l.03,14"/>
+      <path class="cls-3" d="M136,40l-9.9,9.9"/>
+    </g>
+  </g>
+</svg>

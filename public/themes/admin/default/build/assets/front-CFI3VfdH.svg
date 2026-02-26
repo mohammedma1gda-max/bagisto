@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+      }
+
+      .cls-3 {
+        fill: #2096ed;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" y="0" width="120" height="120"/>
+  <path class="cls-3" d="M60,15l26.71,48.5c.19,.65,.29,1.32,.29,2,0,7.46-12.09,13.5-27,13.5s-27-6.04-27-13.5c0-.68,.1-1.35,.29-2L60,15Z"/>
+  <path class="cls-2" d="M38,63.5c2.17,3.67,10,10.5,24,8.5"/>
+  <path class="cls-2" d="M66,34l15.4,28m1.1,2l-.3-.55"/>
+</svg>
